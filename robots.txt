@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://artemleonich.github.io/anonymizer-support/sitemap.xml
+Sitemap: https://artemleonich.github.io/creatorstudio-support/sitemap.xml
+Sitemap: https://artemleonich.github.io/dictofon-support/sitemap.xml
+Sitemap: https://artemleonich.github.io/kadr-support/sitemap.xml
+Sitemap: https://artemleonich.github.io/lux-support/sitemap.xml
+Sitemap: https://artemleonich.github.io/mozhnoli-support/sitemap.xml
